@@ -6,7 +6,7 @@ Node.js and npm are essential to Angular development.
 
 [Get it now](https://docs.npmjs.com/getting-started/installing-node) if it's not already installed on your machine.
 
-**Verify that you are running at least node `v18.19.x` and npm `10.2.x`**
+**Verify that you are running at least Node.js `v22.12.x` and npm `10.9.x`**
 by running `node -v` and `npm -v` in a terminal/console window.
 Older versions produce errors.
 
@@ -17,7 +17,7 @@ We recommend [nvm](https://github.com/creationix/nvm) or [n](https://github.com/
 Clone this repo into new project folder (e.g., `my-proj`).
 
 ```bash
-git clone  https://github.com/l-lin/angular-datatables
+git clone https://github.com/stherrienaspnet/angular-datatables.git
 cd angular-datatables
 ```
 
@@ -63,8 +63,8 @@ ng update @angular/cli @angular/core
 You can also install a specific Angular version using the below code:
 
 ```bash
-# Downgrade to Angular 15
-ng update @angular/cli@15 @angular/core@15
+# Update to Angular 21
+ng update @angular/cli@21 @angular/core@21
 ```
 
 ## Testing
@@ -131,7 +131,7 @@ npm version major
 npm version 8.3.2
 ```
 
-Then go to the [release page](https://github.com/l-lin/angular-datatables/releases) and manually
+Then go to the [release page](https://github.com/stherrienaspnet/angular-datatables/releases) and manually
 create a new release. There is an automatic [Github action](./.github/workflows/publish.yml) that
 publishes automatically to NPM repository.
 
@@ -179,9 +179,9 @@ To test schematics, you will need to setup `verdaccio`, publish the library loca
 
    `ng new my-demo-project`
 
-6. Install `angular-datatables` to this demo project by running:
+6. Install `@stherrienaspnet/angular-datatables` to this demo project by running:
 
-   `ng add --registry=http://localhost:4873 angular-datatables`
+   `ng add --registry=http://localhost:4873 @stherrienaspnet/angular-datatables`
 
 ### Notes
 

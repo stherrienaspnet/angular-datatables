@@ -1,5 +1,5 @@
 import { AfterViewInit, Component, OnDestroy, OnInit, ViewChild } from '@angular/core';
-import { DataTableDirective } from 'angular-datatables';
+import { DataTableDirective } from '@stherrienaspnet/angular-datatables';
 import { Config } from 'datatables.net';
 import { Subject } from 'rxjs';
 

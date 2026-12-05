@@ -40,7 +40,7 @@ It could be many things but in general it could be because you're using "Angular
 
 > 'Warning: Unable to fully load <project> for sourcemap flattening; ENOENT: no such file or directory* '
 
-This has been fixed in newer version of `angular-datatables`. You can find latest releases for your project's Angular version on [Releases](https://github.com/l-lin/angular-datatables/releases) page.
+This has been fixed in newer versions of `@stherrienaspnet/angular-datatables`. You can find latest releases for your project's Angular version on the fork's [Releases](https://github.com/stherrienaspnet/angular-datatables/releases) page.
 
 > 'DataTables warning: table id=xx - Cannot reinitialise DataTable. For more information about this error, please see http://datatables.net/tn/3*'
 

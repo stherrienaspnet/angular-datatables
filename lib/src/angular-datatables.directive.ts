@@ -90,17 +90,18 @@ export class DataTableDirective implements OnDestroy, OnInit {
         // Using setTimeout as a "hack" to be "part" of NgZone
         setTimeout(() => {
           // Assign DT properties here
+          const directive = this;
           let options: ADTSettings = {
-            rowCallback: (row, data, index) => {
+            rowCallback: function (row, data, index) {
               if (resolvedDTOptions.columns) {
                 const columns = resolvedDTOptions.columns;
-                this.applyNgPipeTransform(row, columns);
-                this.applyNgRefTemplate(row, columns, data);
+                directive.applyNgPipeTransform(row, columns);
+                directive.applyNgRefTemplate(row, columns, data);
               }
 
               // run user specified row callback if provided.
               if (resolvedDTOptions.rowCallback) {
-                resolvedDTOptions.rowCallback(row, data, index);
+                resolvedDTOptions.rowCallback.call(this, row, data, index);
               }
             }
           };

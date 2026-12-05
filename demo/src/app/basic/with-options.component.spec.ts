@@ -2,8 +2,8 @@ import { RouterTestingModule } from '@angular/router/testing';
 import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
 import { SecurityContext } from '@angular/core';
 import { ComponentFixture, TestBed, waitForAsync } from '@angular/core/testing';
-import { DataTableDirective, DataTablesModule } from 'angular-datatables';
-import { MarkdownModule } from 'ngx-markdown';
+import { DataTableDirective, DataTablesModule } from '@stherrienaspnet/angular-datatables';
+import { MarkdownModule, SANITIZE } from 'ngx-markdown';
 import { BaseDemoComponent } from '../base-demo/base-demo.component';
 import { WithOptionsComponent } from './with-options.component';
 import { AppRoutingModule } from '../app.routing';
@@ -24,7 +24,7 @@ describe('WithOptionsComponent', () => {
         RouterTestingModule,
         DataTablesModule,
         MarkdownModule.forRoot({
-            sanitize: SecurityContext.NONE
+            sanitize: { provide: SANITIZE, useValue: SecurityContext.NONE }
         })],
     providers: [provideHttpClient(withInterceptorsFromDi())]
 }).createComponent(WithOptionsComponent);

@@ -1,7 +1,7 @@
 ```typescript
 import { Component, OnDestroy, OnInit, ViewChild } from '@angular/core';
 
-import { DataTableDirective } from 'angular-datatables';
+import { DataTableDirective } from '@stherrienaspnet/angular-datatables';
 
 // Example from https://datatables.net/examples/plug-ins/range_filtering.html
 @Component({

@@ -4,10 +4,10 @@
 ">(Recommended)</sup></h5>
 
 ```bash
-ng add angular-datatables
+ng add @stherrienaspnet/angular-datatables
 ```
 
-> You can find latest releases on GitHub [here](https://github.com/l-lin/angular-datatables/releases).
+> You can find latest releases on GitHub [here](https://github.com/stherrienaspnet/angular-datatables/releases).
 
 ##### Manual Installation
 
@@ -17,7 +17,7 @@ ng add angular-datatables
 npm install jquery --save
 npm install datatables.net --save
 npm install datatables.net-dt --save
-npm install angular-datatables --save
+npm install @stherrienaspnet/angular-datatables --save
 npm install @types/jquery --save-dev
 ```
 
@@ -47,7 +47,7 @@ npm install @types/jquery --save-dev
 import { NgModule } from "@angular/core";
 import { BrowserModule } from "@angular/platform-browser";
 
-import { DataTablesModule } from "angular-datatables";
+import { DataTablesModule } from "@stherrienaspnet/angular-datatables";
 
 import { AppComponent } from "./app.component";
 

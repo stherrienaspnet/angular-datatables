@@ -2,10 +2,10 @@ import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http'
 import { SecurityContext, NO_ERRORS_SCHEMA } from '@angular/core';
 import { ComponentFixture, TestBed, waitForAsync } from '@angular/core/testing';
 import { RouterTestingModule } from '@angular/router/testing';
-import { DataTableDirective, DataTablesModule } from 'angular-datatables';
+import { DataTableDirective, DataTablesModule } from '@stherrienaspnet/angular-datatables';
 import { AppRoutingModule } from 'app/app.routing';
 import { BaseDemoComponent } from 'app/base-demo/base-demo.component';
-import { MarkdownModule } from 'ngx-markdown';
+import { MarkdownModule, SANITIZE } from 'ngx-markdown';
 
 import { WithAjaxCallbackComponent } from './with-ajax-callback.component';
 
@@ -25,7 +25,7 @@ describe('WithAjaxCallbackComponent', () => {
         RouterTestingModule,
         DataTablesModule,
         MarkdownModule.forRoot({
-            sanitize: SecurityContext.NONE
+            sanitize: { provide: SANITIZE, useValue: SecurityContext.NONE }
         })],
     providers: [provideHttpClient(withInterceptorsFromDi())]
 }).createComponent(WithAjaxCallbackComponent);

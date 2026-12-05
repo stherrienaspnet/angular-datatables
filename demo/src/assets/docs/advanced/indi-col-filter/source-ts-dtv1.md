@@ -1,7 +1,7 @@
 ```typescript
 import { AfterViewInit, Component, OnInit, ViewChild } from '@angular/core';
 
-import { DataTableDirective } from 'angular-datatables';
+import { DataTableDirective } from '@stherrienaspnet/angular-datatables';
 
 @Component({
   selector: 'app-individual-column-filtering',

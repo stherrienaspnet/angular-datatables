@@ -30,7 +30,6 @@ Add the dependencies in the scripts and styles attributes:
               "node_modules/jszip/dist/jszip.js",
               "node_modules/datatables.net-buttons/js/dataTables.buttons.min.js",
               "node_modules/datatables.net-buttons/js/buttons.colVis.min.js",
-              "node_modules/datatables.net-buttons/js/buttons.flash.min.js",
               "node_modules/datatables.net-buttons/js/buttons.html5.min.js",
               "node_modules/datatables.net-buttons/js/buttons.print.min.js",
             ],

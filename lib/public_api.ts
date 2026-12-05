@@ -12,3 +12,4 @@
  */
 export { DataTableDirective } from './src/angular-datatables.directive';
 export { DataTablesModule } from './src/angular-datatables.module';
+export type { ADTSettings } from './src/models/settings';

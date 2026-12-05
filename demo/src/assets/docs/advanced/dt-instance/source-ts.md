@@ -1,7 +1,7 @@
 ```typescript
 import { Component, OnInit, ViewChild } from '@angular/core';
 
-import { DataTableDirective } from 'angular-datatables';
+import { DataTableDirective } from '@stherrienaspnet/angular-datatables';
 import { Config } from 'datatables.net';
 
 @Component({
