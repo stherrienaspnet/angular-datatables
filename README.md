@@ -18,6 +18,26 @@ The major version of the package (using [Semantic Versioning](http://semver.org/
 with the major version of Angular. Use `@stherrienaspnet/angular-datatables` 20.x with Angular 20
 or 21.x with Angular 21.
 
+# Migrating from `angular-datatables` 19
+
+Keep the existing `DataTablesModule` and directive usage. Update the dependency and change the
+package name in TypeScript imports:
+
+```bash
+# For Angular 20
+npm install @stherrienaspnet/angular-datatables@^20.0.0
+
+# For Angular 21 instead
+npm install @stherrienaspnet/angular-datatables@^21.0.0
+```
+
+```typescript
+import { DataTablesModule } from '@stherrienaspnet/angular-datatables';
+```
+
+`ADTSettings` is also exported from the package entry point for consumers that previously imported it
+from an internal `src/models/settings` path.
+
 # Getting involved
 
 Check the [developer guide](DEVELOPER.md)
