@@ -1,6 +1,6 @@
 {
   "name": "@stherrienaspnet/angular-datatables",
-  "version": "21.0.0",
+  "version": "20.0.0",
   "description": "Angular directive for DataTables",
   "keywords": [
     "Angular",
@@ -15,14 +15,14 @@
   "schematics": "./schematics/src/collection.json",
   "license": "MIT",
   "peerDependencies": {
-    "@angular/common": "^21.0.0",
-    "@angular/core": "^21.0.0",
-    "@angular/platform-browser": "^21.0.0",
+    "@angular/common": "^20.0.0",
+    "@angular/core": "^20.0.0",
+    "@angular/platform-browser": "^20.0.0",
     "datatables.net": "^2.0.3",
     "datatables.net-dt": "^2.0.3",
     "jquery": "^3.6.0",
     "rxjs": "^7.4.0",
-    "zone.js": "~0.16.0"
+    "zone.js": "~0.15.0"
   },
   "repository": {
     "type": "git",
