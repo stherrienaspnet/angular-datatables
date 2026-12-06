@@ -67,6 +67,12 @@ You can also install a specific Angular version using the below code:
 ng update @angular/cli@21 @angular/core@21
 ```
 
+### Dependency security
+
+The root `package.json` uses overrides to patch transitive dependencies without changing the
+supported Angular major. A small `patch-package` patch adapts Karma's file discovery to the patched
+`glob` API; keep it until Karma supports that API upstream.
+
 ## Testing
 
 These tools are configured for specific conventions described below.

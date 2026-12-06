@@ -29,15 +29,14 @@
               "node_modules/datatables.net-colreorder-dt/css/colReorder.dataTables.min.css",
               "node_modules/datatables.net-responsive-dt/css/responsive.dataTables.min.css",
               "node_modules/datatables.net-select-dt/css/select.dataTables.min.css",
-              "node_modules/materialize-css/dist/css/materialize.css",
+              "node_modules/@materializecss/materialize/dist/css/materialize.css",
               "node_modules/prism-themes/themes/prism-material-dark.css",
               "demo/src/styles.css",
               "node_modules/prismjs/plugins/toolbar/prism-toolbar.css"
             ],
             "scripts": [
               "node_modules/jquery/dist/jquery.js",
-              "node_modules/tether/dist/js/tether.js",
-              "node_modules/materialize-css/dist/js/materialize.js",
+              "node_modules/@materializecss/materialize/dist/js/materialize.js",
               "node_modules/jszip/dist/jszip.js",
               "node_modules/datatables.net/js/dataTables.min.js",
               "node_modules/datatables.net-buttons/js/dataTables.buttons.min.js",
@@ -107,7 +106,6 @@
             "tsConfig": "demo/src/tsconfig.spec.json",
             "scripts": [
               "node_modules/jquery/dist/jquery.js",
-              "node_modules/tether/dist/js/tether.js",
               "node_modules/datatables.net/js/dataTables.min.js",
               "node_modules/jszip/dist/jszip.js",
               "node_modules/datatables.net-buttons/js/dataTables.buttons.js",
@@ -125,7 +123,7 @@
               "node_modules/datatables.net-colreorder-dt/css/colReorder.dataTables.css",
               "node_modules/datatables.net-responsive-dt/css/responsive.dataTables.css",
               "node_modules/datatables.net-select-dt/css/select.dataTables.css",
-              "node_modules/materialize-css/dist/css/materialize.css",
+              "node_modules/@materializecss/materialize/dist/css/materialize.css",
               "demo/src/styles.css"
             ],
             "assets": [

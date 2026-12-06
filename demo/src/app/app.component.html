@@ -1,11 +1,11 @@
 <header>
   <div class="container">
-    <a data-activates="nav-mobile" class="button-collapse top-nav waves-effect waves-light circle hide-on-large-only">
+    <a data-target="nav-mobile" class="sidenav-trigger top-nav waves-effect waves-light circle hide-on-large-only">
       <i class="material-icons">menu</i>
     </a>
   </div>
 
-  <ul id="nav-mobile" class="side-nav fixed">
+  <ul id="nav-mobile" class="sidenav sidenav-fixed">
     <li class="logo">
       <h3>
         <a id="logo-container" routerLink="" class="brand-logo">
@@ -18,7 +18,7 @@
       </h3>
     </li>
     <li>
-      <a class="dt-version-button btn-flat" data-activates='dropdown1'>
+      <a class="dt-version-button dropdown-trigger btn-flat" data-target="dropdown1">
         DT version: '{{dtVersion}}'
         <svg class="caret" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"></path><path d="M0 0h24v24H0z" fill="none"></path></svg>
       </a>

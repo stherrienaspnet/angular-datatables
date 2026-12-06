@@ -4,6 +4,7 @@ import { filter, Subscription } from 'rxjs';
 import { DtVersionService } from './dt-version.service';
 
 declare var $: any;
+declare var M: any;
 
 @Component({
     selector: 'app-root',
@@ -26,7 +27,7 @@ export class AppComponent implements OnInit, OnDestroy {
 
   ngOnInit(): void {
     $.fn.dataTable.ext.errMode = 'none';
-    $('.button-collapse').sideNav({
+    M.Sidenav.init(document.querySelectorAll('.sidenav'), {
       closeOnClick: true
     });
 
@@ -35,20 +36,18 @@ export class AppComponent implements OnInit, OnDestroy {
       .subscribe(_ => {
         // Note: setTimeout is needed to let DOM render tabs
         setTimeout(() => {
-          $('ul.tabs').tabs();
+          M.Tabs.init(document.querySelectorAll('ul.tabs'));
         }, 600);
       });
 
       // Init DT version picker
-    $('.dt-version-button').dropdown({
+    M.Dropdown.init(document.querySelectorAll('.dt-version-button'), {
       inDuration: 300,
       outDuration: 225,
       constrainWidth: true, // Does not change width of dropdown to that of the activator
       hover: false, // Activate on hover
-      gutter: 14,
-      belowOrigin: true,
       alignment: 'left', // Displays dropdown with edge aligned to the left of button
-      stopPropagation: true // Stops event propagation
+      closeOnClick: true
     });
 
   }
