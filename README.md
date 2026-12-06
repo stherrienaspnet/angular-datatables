@@ -35,8 +35,13 @@ npm install @stherrienaspnet/angular-datatables@^21.0.0
 import { DataTablesModule } from '@stherrienaspnet/angular-datatables';
 ```
 
-`ADTSettings` is also exported from the package entry point for consumers that previously imported it
-from an internal `src/models/settings` path.
+The types `ADTSettings`, `ADTColumns`, `ADTTemplateRef` and `ADTTemplateRefContext` are exported from
+the package entry point. If you previously imported them from the internal
+`angular-datatables/src/models/settings` path, import them from the package root instead:
+
+```typescript
+import { ADTSettings, ADTColumns } from '@stherrienaspnet/angular-datatables';
+```
 
 # Getting involved
 
