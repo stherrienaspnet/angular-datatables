@@ -1,3 +1,4 @@
+import { By } from '@angular/platform-browser';
 import { RouterTestingModule } from '@angular/router/testing';
 import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
 import { NO_ERRORS_SCHEMA, SecurityContext } from '@angular/core';
@@ -59,6 +60,23 @@ describe('RerenderComponent', () => {
     triggerBtn.dispatchEvent(new Event('click'));
 
     expect(rerenderSpy).toHaveBeenCalled();
+  });
+
+  it('should replace the DataTable instance when rerendering', async () => {
+    await fixture.whenStable();
+
+    const query = fixture.debugElement.query(By.directive(DataTableDirective));
+    const directive = query.injector.get(DataTableDirective);
+    const firstInstance = await directive.dtInstance;
+    const triggerBtns = Array.from(fixture.nativeElement.querySelectorAll('button')) as HTMLButtonElement[];
+    const triggerBtn = triggerBtns.find(e => e.textContent?.includes('Rerender')) as HTMLButtonElement;
+
+    triggerBtn.click();
+    await fixture.whenStable();
+
+    const nextInstance = await directive.dtInstance;
+    expect(nextInstance).not.toBe(firstInstance);
+    expect(nextInstance.rows().count()).toBeGreaterThan(0);
   });
 
 });
