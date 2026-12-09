@@ -149,6 +149,9 @@ To build the schematics, issue the following command:
 
 `npm run lib:schematics:build`
 
+The build copies the MIT license into the distributable and marks the schematics
+directory as CommonJS so that `ng add` can load it inside the ESM library package.
+
 ## Testing
 
 To test schematics, you will need to setup `verdaccio`, publish the library locally in your machine, then install it via `ng add` in another Angular project, preferably a newly created one in another terminal window.
