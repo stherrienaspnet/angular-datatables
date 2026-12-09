@@ -2,7 +2,10 @@
   "extends": "../../tsconfig.json",
   "compilerOptions": {
     "outDir": "../out-tsc/spec",
-    "baseUrl": "",
+    "paths": {
+      "app/*": ["./app/*"]
+    },
+    "types": ["jasmine", "jquery", "node"],
     "skipDefaultLibCheck": true,
     "skipLibCheck": true
   },
