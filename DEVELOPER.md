@@ -6,7 +6,7 @@ Node.js and npm are essential to Angular development.
 
 [Get it now](https://docs.npmjs.com/getting-started/installing-node) if it's not already installed on your machine.
 
-**Verify that you are running at least Node.js `v22.12.x` and npm `10.9.x`**
+**Verify that you are running Node.js `v22.23.4` (minimum supported: `v22.22.3`) and npm `10.9.x`**
 by running `node -v` and `npm -v` in a terminal/console window.
 Older versions produce errors.
 
@@ -63,8 +63,8 @@ ng update @angular/cli @angular/core
 You can also install a specific Angular version using the below code:
 
 ```bash
-# Update to Angular 21
-ng update @angular/cli@21 @angular/core@21
+# Update to Angular 22
+ng update @angular/cli@22 @angular/core@22
 ```
 
 ### Dependency security

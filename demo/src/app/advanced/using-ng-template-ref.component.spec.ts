@@ -1,5 +1,5 @@
 import { RouterTestingModule } from '@angular/router/testing';
-import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
+import { provideHttpClient, withInterceptorsFromDi, withXhr } from '@angular/common/http';
 import { NO_ERRORS_SCHEMA, SecurityContext } from '@angular/core';
 import { ComponentFixture, TestBed, waitForAsync } from '@angular/core/testing';
 import { DataTableDirective, DataTablesModule } from '@stherrienaspnet/angular-datatables';
@@ -34,7 +34,7 @@ describe('UsingNgTemplateRefComponent', () => {
         FormsModule],
     providers: [
         UpperCasePipe,
-        provideHttpClient(withInterceptorsFromDi())
+        provideHttpClient(withXhr(), withInterceptorsFromDi())
     ]
 }).createComponent(UsingNgTemplateRefComponent);
 
